@@ -9,9 +9,6 @@ a{color:inherit;text-decoration:none}img{max-width:100%;display:block}ul{list-st
 @keyframes ld{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 body.ready .loader{opacity:0;visibility:hidden}
 .progress{position:fixed;top:0;left:0;height:3px;width:100%;background:linear-gradient(90deg,var(--c),var(--g));transform:scaleX(0);transform-origin:left;z-index:60}
-.cursor{position:fixed;left:0;top:0;width:34px;height:34px;border:1.5px solid var(--c);border-radius:50%;pointer-events:none;z-index:90;opacity:0;transition:width .2s,height .2s,background .2s,opacity .3s;mix-blend-mode:screen}
-.cursor.on{opacity:.9}.cursor.big{width:64px;height:64px;background:rgba(34,211,238,.12)}
-@media(hover:none){.cursor{display:none}}
 .bg{position:fixed;inset:0;z-index:-1;overflow:hidden}
 .orb{position:absolute;border-radius:50%;filter:blur(110px);opacity:.30}
 .o1{width:520px;height:520px;background:var(--c);top:-140px;left:-120px;animation:fl 18s ease-in-out infinite}
@@ -98,3 +95,5 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--c);outline-offset:3
 .nav nav{border-radius:0 0 18px 18px;position:absolute;top:100%;bottom:auto;left:0;right:0;display:block;height:auto;gap:0;background:rgba(11,11,12,.98);padding:6px 20px 16px;margin:0;border-bottom:1px solid var(--br);opacity:0;visibility:hidden;transform:translateY(-12px);transition:opacity .25s,transform .25s,visibility .25s}.nav nav.open{opacity:1;visibility:visible;transform:none}.nav nav a{display:block;padding:14px 0;border-bottom:1px solid var(--br);font-size:18px;color:var(--t)}
 .chip{display:none}.stats{gap:22px}.stats b{font-size:36px}.sec{padding-top:80px}.timeline li{flex-direction:column;align-items:flex-start;gap:6px}.wa{right:14px;bottom:14px;width:48px;height:48px}.top{right:18px;bottom:72px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important;transition-delay:0s!important}.reveal{opacity:1;transform:none}h1 .l{transform:none}.track{animation:none}}
+
+@media(hover:none){.wa{opacity:0;visibility:hidden}.wa.show{opacity:1;visibility:visible}}
