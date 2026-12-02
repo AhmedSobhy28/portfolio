@@ -5,17 +5,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="color-scheme" content="dark">
-    <title>Ahmed Sobhy | Web Developer &amp; IT Student</title>
+    <title>Ahmed Sobhy | Full-Stack Web Developer, Alexandria, Egypt</title>
 
-    <meta name="description" content="Ahmed Sobhy — Software engineer and full-stack web developer specializing in secure, modern web applications (React/Next.js, Node/NestJS) with a networking and security background (CCNA, Network+, Linux).">
-    <meta property="og:title" content="Ahmed Sobhy | Web Developer &amp; IT Student">
-    <meta property="og:description" content="Software engineer and full-stack web developer specializing in secure, modern web applications (React/Next.js, Node/NestJS) with a networking and security background.">
+    <meta name="description" content="Ahmed Sobhy, full-stack web developer and IT student in Alexandria, Egypt, specializing in secure, modern web applications (React/Next.js, Node/NestJS) with a networking and security background (CCNA, Network+, Linux).">
+    <meta property="og:title" content="Ahmed Sobhy | Full-Stack Web Developer, Alexandria, Egypt">
+    <meta property="og:description" content="Full-stack web developer and IT student in Alexandria, Egypt, specializing in secure, modern web applications (React/Next.js, Node/NestJS) with a networking and security background.">
     <meta property="og:image" content="https://ahmedsobhy.vercel.app/profile.png">
     <meta property="og:url" content="https://ahmedsobhy.vercel.app/">
     <meta property="og:type" content="website">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Ahmed Sobhy | Web Developer &amp; IT Student">
-    <meta name="twitter:description" content="Software engineer and full-stack web developer specializing in secure, modern web applications (React/Next.js, Node/NestJS) with a networking and security background.">
+    <meta name="twitter:title" content="Ahmed Sobhy | Full-Stack Web Developer, Alexandria, Egypt">
+    <meta name="twitter:description" content="Full-stack web developer and IT student in Alexandria, Egypt, specializing in secure, modern web applications (React/Next.js, Node/NestJS) with a networking and security background.">
     <meta name="twitter:image" content="https://ahmedsobhy.vercel.app/profile.png">
 
     <link rel="icon" href="logo.png" type="image/png">
@@ -42,7 +42,7 @@
 <body>
 
     <nav class="cyber-nav">
-        <img src="logo.png" alt="Logo" class="nav-logo">
+        <img src="logo.png" alt="Ahmed Sobhy logo" class="nav-logo" width="40" height="40">
         <div class="nav-links">
             <a href="#hero" data-nav-section="hero">00. ROOT</a>
             <a href="#about" data-nav-section="about">01. ABOUT</a>
@@ -71,18 +71,23 @@
                 </svg>
             </div>
 
-            <h1 class="hero-name-bg"><span class="name-word name-word-left">AHMED</span> <span class="name-word name-word-right">SOBHY</span></h1>
+            <div class="hero-name-bg" aria-hidden="true"><span class="name-word name-word-left">AHMED</span> <span class="name-word name-word-right">SOBHY</span></div>
 
             <div class="hero-image-wrapper">
-                <img src="profile.png" alt="Ahmed Sobhy" class="hero-img">
+                <img src="profile.png" alt="Portrait of Ahmed Sobhy, full-stack web developer" class="hero-img">
             </div>
 
             <h1 class="hero-name-fg"><span class="name-word name-word-left">AHMED</span> <span class="name-word name-word-right">SOBHY</span></h1>
 
             <div class="hero-intro">
-                <span class="hero-intro-role">IT Student — Networking Track</span>
-                <p>Studying Information Technology with a specialization in networking — CCNA, Network+,
-                    Linux — and building full-stack web projects (React/Next.js, Node/NestJS) on the side, out of genuine passion.</p>
+                <span class="hero-intro-role">Full-Stack Web Developer · IT Student</span>
+                <span class="hero-intro-loc"><i class="fa-solid fa-location-dot"></i> Alexandria, Egypt · Available for freelance work</span>
+                <p>IT student specializing in networking (CCNA, Network+, Linux), building full-stack projects with React/Next.js and Node/NestJS.</p>
+                <div class="hero-cta">
+                    <a href="Ahmed_Sobhy_CV.pdf" target="_blank" rel="noopener noreferrer" class="hero-btn hero-btn-primary"><i class="fa-solid fa-file-arrow-down"></i> Download CV</a>
+                    <a href="#contact" class="hero-btn"><i class="fa-solid fa-envelope"></i> Contact</a>
+                    <a href="https://github.com/AhmedSobhy28" target="_blank" rel="noopener noreferrer" class="hero-btn"><i class="fa-brands fa-github"></i> GitHub</a>
+                </div>
             </div>
 
             <div id="orbit-system">
@@ -130,7 +135,7 @@
                             databases doing real work — end to end, from the first component to a live deployment.</p>
                         <p>Everything below started as something specific, not an exercise: a graduation project that
                             models drug interactions in 3D, a QR generator I still push updates to on weekends, a
-                            produce delivery platform I'm building for an actual store here in Alexandria. Each one
+                            produce delivery platform I built for an actual store here in Alexandria (currently paused). Each one
                             shipped because a real problem needed solving, not because a tutorial said to build it. And
                             knowing how systems get broken into, from the networking side, changes how I build them in
                             the first place.</p>
@@ -186,7 +191,8 @@
                             <h3>MediTrust Core</h3>
                             <div class="card-tags"><span>PHP</span><span>MySQL</span><span>QR Auth</span></div>
                             <p>Full-scale graduation web application with an admin dashboard and integrated
-                                QR code scanning architecture for authenticated medical tracking.</p>
+                                QR code scanning architecture for authenticated medical tracking.
+                                <span class="case-study"><strong>Problem:</strong> counterfeit medicine. Scan the QR code on a medicine box and the app shows its status. <strong>Status:</strong> working pilot with about 5 medicines, about 5 users and 1 admin.</span></p>
                             <div class="card-links">
                                 <a href="http://meditrust.scienceontheweb.net/" class="card-link">View Project <i
                                         class="fa-solid fa-arrow-right"></i></a>
@@ -221,7 +227,8 @@
                         <div class="card-content">
                             <h3>Dynamic QR Generator</h3>
                             <div class="card-tags"><span>Next.js</span><span>React</span><span>Tailwind</span></div>
-                            <p>A high-performance, full-stack QR code generation tool featuring custom aesthetic designs, dynamic analytics tracking, and backend endpoints.</p>
+                            <p>A high-performance, full-stack QR code generation tool featuring custom aesthetic designs, dynamic analytics tracking, and backend endpoints.
+                                <span class="case-study"><strong>What it does:</strong> interactive QR generator with several QR styling options and fast response. <strong>Status:</strong> live, no usage data yet.</span></p>
                             <div class="card-links">
                                 <a href="https://dynamic-qr-gen-zeta.vercel.app/" class="card-link">View Project <i class="fa-solid fa-arrow-right"></i></a>
                                 <a href="https://github.com/AhmedSobhy28/dynamic-qr-gen" target="_blank" rel="noopener noreferrer"
@@ -380,7 +387,7 @@
                                 <div class="card-tags"><span>NestJS</span><span>PostgreSQL</span><span>Prisma</span></div>
                             </div>
                             <p>Full-stack study scheduling platform (pnpm monorepo, 23 REST endpoints) with a three-phase
-                                scheduling engine: weighted priority scoring, SM-2 spaced repetition, greedy slot assignment.</p>
+                                scheduling engine: weighted priority scoring, SM-2 spaced repetition, greedy slot assignment, with AI assistance for planning study time. I have used it myself to organize my study.</p>
                             <div class="progress-row">
                                 <div class="progress-track"><div class="progress-fill" data-progress="65"></div></div>
                                 <span class="progress-percent">65%</span>
@@ -397,13 +404,9 @@
                                 <div class="card-tags"><span>React</span><span>NestJS</span><span>Prisma</span></div>
                             </div>
                             <p>A dedicated produce delivery platform for a single Alexandria store — React/Vite/TypeScript
-                                frontend, NestJS/PostgreSQL backend. A real single-vendor storefront, not a marketplace.</p>
-                            <div class="progress-row">
-                                <div class="progress-track"><div class="progress-fill" data-progress="50"></div></div>
-                                <span class="progress-percent">50%</span>
-                            </div>
-                        </div>
-                        <div class="upcoming-status"><i class="fa-solid fa-clock"></i> Coming Soon</div>
+                                frontend, NestJS/PostgreSQL backend. A real single-vendor storefront, not a marketplace. Status: paused, no products or orders yet.</p>
+</div>
+                        <div class="upcoming-status"><i class="fa-solid fa-pause"></i> Paused</div>
                     </div>
                 </div>
 
@@ -698,7 +701,7 @@
     <!-- Certificate lightbox: populated/opened by main.js when a credential-box has data-cert -->
     <div class="cert-lightbox" id="cert-lightbox">
         <span class="cert-lightbox-close" id="cert-lightbox-close"><i class="fa-solid fa-xmark"></i></span>
-        <img src="" alt="Certificate" id="cert-lightbox-img">
+        <img src="data:image/gif;base64,R0lGODlhAQABAAAAACwAAAAAAQABAAA=" alt="Certificate preview" id="cert-lightbox-img">
     </div>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>

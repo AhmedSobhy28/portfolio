@@ -370,7 +370,7 @@ body::before {
   font-weight: 700;
 }
 .orbit-icon span {
-  font-size: 0.65rem;
+  font-size: 0.75rem;
   margin-top: 5px;
   font-family: var(--font-mono);
   letter-spacing: 1px;
@@ -668,7 +668,7 @@ section {
     border: 1px solid var(--theme-color); /* إطار بنفس لون الكارت */
     padding: 0.3rem 1rem; 
     border-radius: 30px; 
-    font-size: 0.65rem; 
+    font-size: 0.75rem; 
     font-weight: 800; 
     font-family: var(--font-display);
     letter-spacing: 1px; 
@@ -718,7 +718,7 @@ section {
   align-self: start;
 }
 .card-content .card-tags span {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   padding: 0.3rem 0.8rem;
   border: 1px solid var(--theme-color);
   border-radius: 20px;
@@ -1192,7 +1192,7 @@ section {
   .project-label {
     left: 20px;
   }
-  .coming-soon-label { right: 20px; font-size: 0.6rem; padding: 0.3rem 0.8rem; }
+  .coming-soon-label { right: 20px; font-size: 0.75rem; padding: 0.3rem 0.8rem; }
 }
 
 /* --- Terminal Typewriter Logic --- */
@@ -1359,7 +1359,7 @@ section {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   color: var(--accent-cyan, #00fff2);
   opacity: 0.7;
 }
@@ -1390,7 +1390,7 @@ section {
 }
 .credential-issuer {
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   letter-spacing: 0.5px;
   color: var(--text-muted, #999);
   text-transform: uppercase;
@@ -1400,7 +1400,7 @@ section {
 .credential-status {
   display: inline-block;
   font-family: "JetBrains Mono", monospace;
-  font-size: 0.65rem;
+  font-size: 0.75rem;
   letter-spacing: 0.5px;
   text-transform: uppercase;
   padding: 0.2rem 0.65rem;
@@ -1417,7 +1417,7 @@ section {
 .credential-view-hint {
   margin-top: 0.75rem;
   font-family: var(--font-mono);
-  font-size: 0.65rem;
+  font-size: 0.75rem;
   letter-spacing: 0.5px;
   color: var(--accent-cyan, #00fff2);
   opacity: 0;
@@ -1517,7 +1517,7 @@ section {
 }
 .form-group label {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.8px;
   text-transform: uppercase;
   color: var(--accent-cyan);
@@ -1552,7 +1552,7 @@ section {
   font-family: var(--font-mono);
 }
 .form-note {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   color: var(--text-muted);
   line-height: 1.5;
 }
@@ -1605,7 +1605,7 @@ section {
 }
 .backlog-card-badge {
   font-family: var(--font-mono);
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   letter-spacing: 0.5px;
   text-transform: uppercase;
   padding: 0.3rem 0.7rem;
@@ -1636,7 +1636,7 @@ section {
   gap: 0.4rem;
 }
 .backlog-card .card-tags span {
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   padding: 0.2rem 0.6rem;
   border: 1px solid rgba(255, 255, 255, 0.15);
   border-radius: 20px;
@@ -1686,7 +1686,7 @@ section {
 }
 .progress-percent {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   color: var(--accent-cyan);
   white-space: nowrap;
   min-width: 2.6em;
@@ -1757,7 +1757,7 @@ section {
   transition: color 0.25s ease, border-color 0.25s ease, background 0.25s ease;
 }
 .backlog-tab-count {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   opacity: 0.7;
 }
 .backlog-tab:hover {
@@ -1810,7 +1810,7 @@ section {
 
 .form-char-count {
   align-self: flex-end;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   color: var(--text-muted);
   font-family: var(--font-mono);
   margin-top: -0.3rem;
@@ -1987,7 +1987,7 @@ section {
         }
 
         .upcoming-title-row .card-tags span {
-            font-size: 0.68rem;
+            font-size: 0.75rem;
             padding: 0.15rem 0.5rem;
             border: 1px solid rgba(255, 255, 255, 0.15);
             border-radius: 20px;
@@ -2007,7 +2007,7 @@ section {
             align-items: center;
             gap: 0.4rem;
             font-family: 'JetBrains Mono', monospace;
-            font-size: 0.7rem;
+            font-size: 0.75rem;
             letter-spacing: 0.5px;
             color: var(--text-muted, #999);
             white-space: nowrap;
@@ -2069,7 +2069,7 @@ section {
             white-space: normal;
         }
         .upcoming-list-backlog .upcoming-main p {
-            font-size: 0.72rem;
+            font-size: 0.75rem;
             line-height: 1.4;
             /* Clamp the description so cards stay small and uniform — full idea still readable via title/tags. */
             display: -webkit-box;
@@ -2114,7 +2114,7 @@ section {
             color: var(--accent-cyan, #00fff2);
         }
         .suggest-idea-card p {
-            font-size: 0.72rem;
+            font-size: 0.75rem;
             line-height: 1.4;
             color: var(--text-muted, #999);
             margin: 0;
@@ -2245,7 +2245,7 @@ section {
     font-size: 1.15rem;
   }
   .orbit-icon span {
-    font-size: 0.5rem;
+    font-size: 0.75rem;
     margin-top: 3px;
   }
   .orbit-ring {
@@ -2267,7 +2267,7 @@ section {
     z-index: 6;
   }
   .hero-intro-role {
-    font-size: 0.68rem;
+    font-size: 0.75rem;
     letter-spacing: 1.5px;
     margin-bottom: 0.45rem;
   }
@@ -2295,7 +2295,7 @@ section {
   /* --- مؤشر السكرول --- */
   .scroll-indicator {
     bottom: 1.4rem;
-    font-size: 0.65rem;
+    font-size: 0.75rem;
   }
 
   /* --- تفاصيل خلفية --- */
@@ -2328,7 +2328,7 @@ section {
     max-width: 205px !important;
   }
   .hero-intro p {
-    font-size: 0.7rem;
+    font-size: 0.75rem;
   }
 }
 
@@ -2353,4 +2353,34 @@ section {
   .hero-section::after {
     display: none;
   }
+}
+
+/* Hero CTA + location (HR audit fixes) */
+.hero-intro-loc{display:block;font-family:var(--font-mono);font-size:.8rem;color:var(--text-muted);margin-bottom:.6rem}
+.hero-intro-loc i{color:var(--accent-cyan);margin-right:.3rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem}
+.hero-btn{font-family:var(--font-mono);font-size:.8rem;padding:.45rem .8rem;border:1px solid var(--accent-cyan);color:var(--accent-cyan);border-radius:4px;text-decoration:none;background:rgba(6,12,20,.6)}
+.hero-btn:hover,.hero-btn:focus-visible{background:var(--accent-cyan);color:#060c14}
+.hero-btn-primary{background:var(--accent-cyan);color:#060c14;font-weight:600}
+
+.hero-name-bg{font-weight:700;margin:0;line-height:normal}
+.hero-intro{max-width:440px}
+.hero-btn{white-space:nowrap}
+
+.case-study{display:block;font-size:.8rem;line-height:1.5;margin-top:.6rem;padding:.5rem .7rem;border-left:2px solid var(--accent-cyan);background:rgba(0,229,255,.06)}
+.case-study strong{color:var(--accent-cyan)}
+
+/* Mobile: keep the intro card compact so it does not cover the SOBHY name */
+@media (max-width: 768px) {
+  .hero-intro { bottom: 2.2rem; padding: 0.5rem 0.8rem; }
+  .hero-intro p { display: none; }
+  .hero-intro-loc { margin-bottom: 0.4rem; font-size: 0.75rem; }
+  .hero-cta { justify-content: center; flex-wrap: nowrap; gap: 0.4rem; margin-top: 0.4rem; }
+  .hero-btn { font-size: 0.75rem; padding: 0.4rem 0.55rem; }
+}
+
+/* Mobile: a bit more space between AHMED / SOBHY around the photo */
+@media (max-width: 768px) {
+  .hero-name-bg,
+  .hero-name-fg { gap: 27vh !important; }
 }
