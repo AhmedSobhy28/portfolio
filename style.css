@@ -98,6 +98,12 @@ button {
   place-items: center;
   background: var(--bg);
   transition: opacity 0.45s 0.15s, visibility 0.45s 0.15s;
+  /* clears itself even if the script never runs; the script normally hides it sooner */
+  animation: intro-timeout 0.01s linear 3s forwards;
+}
+
+@keyframes intro-timeout {
+  to { opacity: 0; visibility: hidden; }
 }
 
 .intro span {
@@ -1190,6 +1196,11 @@ button:focus-visible {
 /* --- No-script fallback -------------------------------------------------- */
 
 @media (scripting: none) {
+  /* the splash only clears itself from script, so it must not cover the page */
+  .intro {
+    display: none;
+  }
+
   .menu-toggle {
     display: none;
   }
