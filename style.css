@@ -1,8 +1,4 @@
-/* ---------------------------------------------------------------------------
-   Ahmed Sobhy - portfolio stylesheet
-   Dark single-page layout: fixed header, hero, projects grid, stack,
-   credentials timeline and contact. Two self-hosted fonts, no frameworks.
---------------------------------------------------------------------------- */
+/* Ahmed Sobhy - portfolio. Two self-hosted fonts, no frameworks. */
 
 @font-face {
   font-family: 'Space Grotesk';
@@ -87,8 +83,6 @@ button {
   font: inherit;
   color: inherit;
 }
-
-/* --- Intro panel, scroll progress and background ------------------------- */
 
 .intro {
   position: fixed;
@@ -205,8 +199,6 @@ body.ready .intro {
   opacity: 0.55;
 }
 
-/* --- Header -------------------------------------------------------------- */
-
 .site-header {
   position: fixed;
   top: 0;
@@ -281,8 +273,6 @@ body.ready .intro {
   transition: transform 0.3s, opacity 0.3s;
 }
 
-/* --- Buttons ------------------------------------------------------------- */
-
 .button {
   display: inline-flex;
   align-items: center;
@@ -317,8 +307,6 @@ body.ready .intro {
   padding: 8px 18px;
   font-size: 14px;
 }
-
-/* --- Hero ---------------------------------------------------------------- */
 
 .hero {
   display: grid;
@@ -520,8 +508,6 @@ body.ready .intro {
   50% { transform: translateY(-12px); }
 }
 
-/* --- Marquee ------------------------------------------------------------- */
-
 .marquee {
   overflow: hidden;
   padding: 18px 0;
@@ -551,8 +537,6 @@ body.ready .intro {
 @keyframes marquee {
   to { transform: translateX(-50%); }
 }
-
-/* --- Sections ------------------------------------------------------------ */
 
 .section {
   max-width: var(--page-width);
@@ -603,8 +587,6 @@ body.ready .intro {
   }
 }
 
-/* --- Cards --------------------------------------------------------------- */
-
 .card {
   position: relative;
   overflow: hidden;
@@ -638,8 +620,6 @@ body.ready .intro {
   opacity: 1;
 }
 
-/* --- About --------------------------------------------------------------- */
-
 .about-grid {
   display: grid;
   grid-template-columns: 1.3fr 1fr;
@@ -667,8 +647,6 @@ body.ready .intro {
 .facts dd {
   font-size: 17px;
 }
-
-/* --- Projects ------------------------------------------------------------ */
 
 .projects-grid {
   display: grid;
@@ -858,8 +836,6 @@ body.ready .intro {
   letter-spacing: -0.01em;
 }
 
-/* --- Stack --------------------------------------------------------------- */
-
 .stack-panel {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
@@ -874,8 +850,6 @@ body.ready .intro {
 .stack-panel .tags {
   margin: 0;
 }
-
-/* --- Credentials --------------------------------------------------------- */
 
 .timeline {
   position: relative;
@@ -936,8 +910,6 @@ body.ready .intro {
   white-space: nowrap;
 }
 
-/* --- Contact and footer -------------------------------------------------- */
-
 .contact {
   padding-bottom: 100px;
   text-align: center;
@@ -983,8 +955,6 @@ body.ready .intro {
   color: var(--muted);
 }
 
-/* --- Floating actions ---------------------------------------------------- */
-
 .whatsapp {
   position: fixed;
   right: 18px;
@@ -1027,8 +997,6 @@ body.ready .intro {
   visibility: visible;
 }
 
-/* --- Focus and motion preferences ---------------------------------------- */
-
 a:focus-visible,
 button:focus-visible {
   outline: 2px solid var(--accent);
@@ -1051,8 +1019,6 @@ button:focus-visible {
 .skip-link:focus {
   transform: none;
 }
-
-/* --- Responsive ---------------------------------------------------------- */
 
 @media (max-width: 980px) {
   .hero {
@@ -1192,8 +1158,6 @@ button:focus-visible {
     bottom: 72px;
   }
 }
-
-/* --- No-script fallback -------------------------------------------------- */
 
 @media (scripting: none) {
   /* the splash only clears itself from script, so it must not cover the page */
