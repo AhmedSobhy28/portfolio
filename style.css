@@ -369,6 +369,10 @@ body.ready .intro {
 }
 
 .headline .word:last-child .letter {
+  /* the gradient paints only inside the letter's box, so the box has to reach
+     past the descender; the negative margin keeps the line height */
+  padding-bottom: 0.2em;
+  margin-bottom: -0.2em;
   background: linear-gradient(90deg, var(--accent), var(--accent-alt));
   -webkit-background-clip: text;
   background-clip: text;
