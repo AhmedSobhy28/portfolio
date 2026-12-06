@@ -181,7 +181,7 @@
               <dt>What it does</dt>
               <dd>Counterfeit medicine. Scan the QR code on a medicine box and the app shows its status. Admin dashboard and QR authentication.</dd>
               <dt>Status</dt>
-              <dd>Working pilot: about 5 medicines, about 5 users, 1 admin.</dd>
+              <dd>Working pilot: about 5 medicines, about 5 users, 1 admin. Source and database schema are public.</dd>
             </dl>
             <ul class="tags"><li>PHP</li><li>MySQL</li><li>QR Auth</li></ul>
             <div class="links">
@@ -229,14 +229,15 @@
             <h3>Websites Security Checker</h3>
             <dl class="details">
               <dt>What it does</dt>
-              <dd>Checks a site's security headers (CSP, HSTS, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy), ten common ports and seven common paths, and downloads the result as JSON. It is not a vulnerability scanner, and it refuses private and loopback targets, so it cannot be used to probe its own network.</dd>
+              <dd>Checks a site's security headers (CSP, HSTS, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy), ten common ports and seven common paths, and downloads the result as JSON. Python and FastAPI behind the page: it refuses private and loopback targets so it cannot be used to probe its own network, rate-limits each caller, and only answers the pages on its allowlist. It is not a vulnerability scanner.</dd>
               <dt>Status</dt>
-              <dd>Working tool with a web front end.</dd>
+              <dd>Working tool with a web front end. The API is live and documented.</dd>
             </dl>
             <ul class="tags"><li>Python</li><li>Networking</li><li>Auditing</li></ul>
             <div class="links">
               <a href="https://ahmedsobhy28.github.io/Web-Security-Checker/" target="_blank" rel="noopener">Live demo &#8599;</a>
               <a href="https://github.com/AhmedSobhy28/Web-Security-Checker" target="_blank" rel="noopener">Code &#8599;</a>
+              <a href="https://web-security-checker-sable.vercel.app/docs" target="_blank" rel="noopener">API docs &#8599;</a>
             </div>
           </div>
         </article>
@@ -248,19 +249,19 @@
           </a>
           <div class="card-body">
             <div class="project-meta">
-              <span class="kicker">Hardware &middot; Security</span>
-              <span class="badge">Prototype</span>
+              <span class="kicker">Hardware &middot; Architecture</span>
+              <span class="badge">Project page</span>
             </div>
             <h3>BugsBunny Hardware</h3>
             <dl class="details">
               <dt>What it does</dt>
-              <dd>Cybersecurity project on Raspberry Pi: a lightweight, deployable network auditing node.</dd>
+              <dd>Project site for BugsBunny Hardware, a Raspberry Pi node I designed to audit a network: the architecture, the packet flow and the alert path, drawn out diagram by diagram.</dd>
               <dt>Status</dt>
-              <dd>Hardware prototype.</dd>
+              <dd>Design stage. The architecture and the flow are documented here; the node's own code is not in this repo yet, so this repository is the project page.</dd>
             </dl>
             <ul class="tags"><li>Raspberry Pi</li><li>Linux</li><li>Networking</li></ul>
             <div class="links">
-              <a href="https://ahmedsobhy28.github.io/BugsBunnys/" target="_blank" rel="noopener">Live demo &#8599;</a>
+              <a href="https://ahmedsobhy28.github.io/BugsBunnys/" target="_blank" rel="noopener">Project page &#8599;</a>
               <a href="https://github.com/AhmedSobhy28/BugsBunnys" target="_blank" rel="noopener">Code &#8599;</a>
             </div>
           </div>
@@ -292,7 +293,7 @@
         </article>
 
         <article class="card project-card reveal" data-tilt>
-          <a class="shot" href="https://ahmedsobhy28.github.io/weather-app/" target="_blank" rel="noopener" aria-label="Open the Atmospheric Data App live demo">
+          <a class="shot" href="https://ahmedsobhy28.github.io/weather-app/" target="_blank" rel="noopener" aria-label="Open the Weather App live demo">
             <img src="thumbs/weather.svg" alt="Screenshot of the weather station app" width="800" height="450" loading="lazy" decoding="async">
             <span class="shot-label">Live demo &#8599;</span>
           </a>
@@ -301,10 +302,10 @@
               <span class="kicker">Utility &middot; REST API</span>
               <span class="badge">Live</span>
             </div>
-            <h3>Atmospheric Data App</h3>
+            <h3>Weather App</h3>
             <dl class="details">
               <dt>What it does</dt>
-              <dd>Weather app with live data from a public weather API: current conditions, a 24-hour chart, an hour-by-hour forecast, recent places, C/F units, a "my location" button and day and night themes that follow the weather.</dd>
+              <dd>Weather app on live data from a public weather API: current conditions, a 24-hour chart, an hour-by-hour forecast, a 7-day outlook, recent places, C/F units, a "my location" button and an animated sky that follows the weather and the time of day. Data comes from Open-Meteo.</dd>
               <dt>Status</dt>
               <dd>Live. Weather data comes from a free public API, so it is only as accurate as that source.</dd>
             </dl>
