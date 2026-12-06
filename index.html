@@ -229,7 +229,7 @@
             <h3>Websites Security Checker</h3>
             <dl class="details">
               <dt>What it does</dt>
-              <dd>Audits websites for missing security headers (CSP, HSTS, X-Frame-Options), outdated TLS configs, exposed directories and basic XSS/SQLi surface, then writes a structured report.</dd>
+              <dd>Checks a site's security headers (CSP, HSTS, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy), ten common ports and a short list of admin and backup paths, and downloads the result as JSON. It refuses private and loopback targets, so it cannot be used to probe its own network.</dd>
               <dt>Status</dt>
               <dd>Working tool with a web front end.</dd>
             </dl>
