@@ -70,15 +70,15 @@
     </a>
 
     <nav class="nav-links" id="menu" aria-label="Main">
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#stack">Stack</a>
-      <a href="#credentials">Credentials</a>
-      <a href="#contact">Contact</a>
+      <a href="#about"><span class="nav-num">01</span>About</a>
+      <a href="#projects"><span class="nav-num">02</span>Projects</a>
+      <a href="#stack"><span class="nav-num">03</span>Stack</a>
+      <a href="#credentials"><span class="nav-num">04</span>Credentials</a>
+      <a href="#contact"><span class="nav-num">05</span>Contact</a>
       <a class="cv-link" href="https://ahmedsobhy.vercel.app/Ahmed_Sobhy_CV.pdf">Download CV</a>
     </nav>
 
-    <a class="button small magnet" href="https://ahmedsobhy.vercel.app/Ahmed_Sobhy_CV.pdf">CV</a>
+    <a class="button small accent magnet" href="https://ahmedsobhy.vercel.app/Ahmed_Sobhy_CV.pdf">CV</a>
 
     <button class="menu-toggle" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
       <span></span>
@@ -132,6 +132,36 @@
       </div>
     </div>
 
+    <section class="hire" id="hire">
+      <div class="hire-inner">
+        <p class="eyebrow">What I can be hired for</p>
+        <h2 class="hire-title">Four things I do, each with a project behind it.</h2>
+
+        <ul class="hire-grid">
+          <li class="hire-card reveal">
+            <h3>Full-stack web apps</h3>
+            <p>The front end, the API and the database, built and deployed by me. The QR generator is a Next.js front end on a small Redis backend, with short links you can edit after they are printed.</p>
+            <a class="hire-link" href="#project-qr">Dynamic QR Generator <span aria-hidden="true">&#8599;</span></a>
+          </li>
+          <li class="hire-card reveal">
+            <h3>Security audits and hardening</h3>
+            <p>I check what a site gives away: its security headers, its open ports and the paths it leaves reachable, then fix what turns up. The Security Checker does the checking half in the browser.</p>
+            <a class="hire-link" href="#project-secchecker">Websites Security Checker <span aria-hidden="true">&#8599;</span></a>
+          </li>
+          <li class="hire-card reveal">
+            <h3>Network design and Cisco configs</h3>
+            <p>Give me the devices and the goal. I draw the topology, plan the addressing and write the configs with a reason on every line.</p>
+            <a class="hire-link" href="#project-ndg">Network Design Generator <span aria-hidden="true">&#8599;</span></a>
+          </li>
+          <li class="hire-card reveal">
+            <h3>Dashboards and data tools</h3>
+            <p>The admin side of an app: tables, statuses and exports over a real database. MediTrust has an admin dashboard where every medicine box has a QR status.</p>
+            <a class="hire-link" href="#project-meditrust">MediTrust Core <span aria-hidden="true">&#8599;</span></a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
     <section class="section" id="about">
       <p class="eyebrow">01 / About</p>
       <h2 class="section-title reveal">Networking by study, full-stack by passion.</h2>
@@ -163,12 +193,21 @@
     <section class="section" id="projects">
       <p class="eyebrow">02 / Projects</p>
       <h2 class="section-title reveal">Things I built and shipped.</h2>
-      <p class="section-lead reveal">Eight projects, each with a live demo and source code. Click a screenshot to open the demo.</p>
+      <p class="section-lead reveal">Eight shipped projects, each with a live demo and source code. Filter by what you are hiring for, or click a screenshot to open the demo.</p>
 
-      <div class="projects-grid">
-        <article class="card project-card reveal" data-tilt>
+      <div class="project-filter" role="group" aria-label="Filter projects by kind">
+        <button type="button" class="filter-chip" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-chip" data-filter="full-stack" aria-pressed="false">Full-stack apps</button>
+        <button type="button" class="filter-chip" data-filter="security" aria-pressed="false">Security and networking</button>
+        <button type="button" class="filter-chip" data-filter="frontend" aria-pressed="false">Front-end and UI</button>
+        <button type="button" class="filter-chip" data-filter="study" aria-pressed="false">Study projects</button>
+      </div>
+
+      <div class="projects-grid" id="project-grid">
+        <article class="card project-card reveal" data-tilt id="project-meditrust" data-category="full-stack">
           <a class="shot" href="https://meditrust.great-site.net/" target="_blank" rel="noopener" aria-label="Open the MediTrust Core live demo">
-            <img src="thumbs/meditrust.svg" alt="Screenshot of the MediTrust medicine verification app" width="800" height="450" loading="lazy" decoding="async">
+            <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span class="shot-url">meditrust.great-site.net</span></span>
+            <span class="shot-screen"><img src="thumbs/meditrust.svg" alt="Screenshot of the MediTrust medicine verification app" width="800" height="450" loading="lazy" decoding="async"></span>
             <span class="shot-label">Live demo &#8599;</span>
           </a>
           <div class="card-body">
@@ -191,9 +230,10 @@
           </div>
         </article>
 
-        <article class="card project-card reveal" data-tilt>
+        <article class="card project-card reveal" data-tilt id="project-ndg" data-category="security">
           <a class="shot" href="https://network-design-generator-umber.vercel.app/" target="_blank" rel="noopener" aria-label="Open the Network Design Generator live demo">
-            <img src="thumbs/1-ndg.jpg" alt="The Network Design Generator in dark mode, drawing a sample network with one router, two switches and four PCs" width="800" height="450" loading="lazy" decoding="async">
+            <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span class="shot-url">network-design-generator-umber.vercel.app</span></span>
+            <span class="shot-screen"><img src="thumbs/1-ndg.jpg" alt="The Network Design Generator in dark mode, drawing a sample network with one router, two switches and four PCs" width="800" height="450" loading="lazy" decoding="async"></span>
             <span class="shot-label">Live demo &#8599;</span>
           </a>
           <div class="card-body">
@@ -216,9 +256,10 @@
           </div>
         </article>
 
-        <article class="card project-card reveal" data-tilt>
+        <article class="card project-card reveal" data-tilt id="project-secchecker" data-category="security">
           <a class="shot" href="https://ahmedsobhy28.github.io/Web-Security-Checker/" target="_blank" rel="noopener" aria-label="Open the Websites Security Checker live demo">
-            <img src="thumbs/secchecker.svg" alt="Screenshot of the Websites Security Checker terminal-style scanner" width="800" height="450" loading="lazy" decoding="async">
+            <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span class="shot-url">ahmedsobhy28.github.io/Web-Security-Checker</span></span>
+            <span class="shot-screen"><img src="thumbs/secchecker.svg" alt="Screenshot of the Websites Security Checker terminal-style scanner" width="800" height="450" loading="lazy" decoding="async"></span>
             <span class="shot-label">Live demo &#8599;</span>
           </a>
           <div class="card-body">
@@ -242,84 +283,10 @@
           </div>
         </article>
 
-        <article class="card project-card reveal" data-tilt>
-          <a class="shot" href="https://ahmedsobhy28.github.io/BugsBunnys/" target="_blank" rel="noopener" aria-label="Open the BugsBunny Hardware live demo">
-            <img src="thumbs/bugs.svg" alt="Screenshot of the BugsBunny Hardware project site" width="800" height="450" loading="lazy" decoding="async">
-            <span class="shot-label">Live demo &#8599;</span>
-          </a>
-          <div class="card-body">
-            <div class="project-meta">
-              <span class="kicker">Hardware &middot; Architecture</span>
-              <span class="badge">Project page</span>
-            </div>
-            <h3>BugsBunny Hardware</h3>
-            <dl class="details">
-              <dt>What it does</dt>
-              <dd>Project site for BugsBunny Hardware, a Raspberry Pi node I designed to audit a network: the architecture, the packet flow and the alert path, drawn out diagram by diagram.</dd>
-              <dt>Status</dt>
-              <dd>Design stage. The architecture and the flow are documented here; the node's own code is not in this repo yet, so this repository is the project page.</dd>
-            </dl>
-            <ul class="tags"><li>Raspberry Pi</li><li>Linux</li><li>Networking</li></ul>
-            <div class="links">
-              <a href="https://ahmedsobhy28.github.io/BugsBunnys/" target="_blank" rel="noopener">Project page &#8599;</a>
-              <a href="https://github.com/AhmedSobhy28/BugsBunnys" target="_blank" rel="noopener">Code &#8599;</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card project-card reveal" data-tilt>
-          <a class="shot" href="https://cybersec-roadmap-kappa.vercel.app/" target="_blank" rel="noopener" aria-label="Open the Cyber Security Roadmap live demo">
-            <img src="thumbs/roadmap.svg" alt="Screenshot of the Cyber Security Roadmap site" width="800" height="450" loading="lazy" decoding="async">
-            <span class="shot-label">Live demo &#8599;</span>
-          </a>
-          <div class="card-body">
-            <div class="project-meta">
-              <span class="kicker">Security &middot; Learning</span>
-              <span class="badge">Live</span>
-            </div>
-            <h3>Cyber Security Roadmap</h3>
-            <dl class="details">
-              <dt>What it does</dt>
-              <dd>Static learning roadmap from zero knowledge to a first security role: a 30-week, 7-phase timeline in a terminal-style design with search and a progress bar.</dd>
-              <dt>Status</dt>
-              <dd>Live.</dd>
-            </dl>
-            <ul class="tags"><li>InfoSec</li><li>Roadmap</li><li>UI/UX</li></ul>
-            <div class="links">
-              <a href="https://cybersec-roadmap-kappa.vercel.app/" target="_blank" rel="noopener">Live demo &#8599;</a>
-              <a href="https://github.com/AhmedSobhy28/cybersec-roadmap" target="_blank" rel="noopener">Code &#8599;</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card project-card reveal" data-tilt>
-          <a class="shot" href="https://ahmedsobhy28.github.io/weather-app/" target="_blank" rel="noopener" aria-label="Open the Weather App live demo">
-            <img src="thumbs/weather.svg" alt="Screenshot of the weather station app" width="800" height="450" loading="lazy" decoding="async">
-            <span class="shot-label">Live demo &#8599;</span>
-          </a>
-          <div class="card-body">
-            <div class="project-meta">
-              <span class="kicker">Utility &middot; REST API</span>
-              <span class="badge">Live</span>
-            </div>
-            <h3>Weather App</h3>
-            <dl class="details">
-              <dt>What it does</dt>
-              <dd>Weather app on live data from a public weather API: current conditions, a 24-hour chart, an hour-by-hour forecast, a 7-day outlook, recent places, C/F units, a "my location" button and an animated sky that follows the weather and the time of day. Data comes from Open-Meteo.</dd>
-              <dt>Status</dt>
-              <dd>Live. Weather data comes from a free public API, so it is only as accurate as that source.</dd>
-            </dl>
-            <ul class="tags"><li>REST API</li><li>Async</li><li>JS</li></ul>
-            <div class="links">
-              <a href="https://ahmedsobhy28.github.io/weather-app/" target="_blank" rel="noopener">Live demo &#8599;</a>
-              <a href="https://github.com/AhmedSobhy28/weather-app" target="_blank" rel="noopener">Code &#8599;</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card project-card reveal" data-tilt>
+        <article class="card project-card reveal" data-tilt id="project-qr" data-category="full-stack">
           <a class="shot" href="https://dynamic-qr-gen-zeta.vercel.app/" target="_blank" rel="noopener" aria-label="Open the Dynamic QR Generator live demo">
-            <img src="thumbs/qr.svg" alt="Screenshot of the Dynamic QR Generator" width="800" height="450" loading="lazy" decoding="async">
+            <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span class="shot-url">dynamic-qr-gen-zeta.vercel.app</span></span>
+            <span class="shot-screen"><img src="thumbs/qr.svg" alt="Screenshot of the Dynamic QR Generator" width="800" height="450" loading="lazy" decoding="async"></span>
             <span class="shot-label">Live demo &#8599;</span>
           </a>
           <div class="card-body">
@@ -342,9 +309,88 @@
           </div>
         </article>
 
-        <article class="card project-card reveal" data-tilt>
+        <article class="card project-card reveal" data-tilt data-extra id="project-bugsbunny" data-category="security">
+          <a class="shot" href="https://ahmedsobhy28.github.io/BugsBunnys/" target="_blank" rel="noopener" aria-label="Open the BugsBunny Hardware live demo">
+            <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span class="shot-url">ahmedsobhy28.github.io/BugsBunnys</span></span>
+            <span class="shot-screen"><img src="thumbs/bugs.svg" alt="Screenshot of the BugsBunny Hardware project site" width="800" height="450" loading="lazy" decoding="async"></span>
+            <span class="shot-label">Live demo &#8599;</span>
+          </a>
+          <div class="card-body">
+            <div class="project-meta">
+              <span class="kicker">Hardware &middot; Architecture</span>
+              <span class="badge">Project page</span>
+            </div>
+            <h3>BugsBunny Hardware</h3>
+            <dl class="details">
+              <dt>What it does</dt>
+              <dd>Project site for BugsBunny Hardware, a Raspberry Pi node I designed to audit a network: the architecture, the packet flow and the alert path, drawn out diagram by diagram.</dd>
+              <dt>Status</dt>
+              <dd>Design stage. The architecture and the flow are documented here; the node's own code is not in this repo yet, so this repository is the project page.</dd>
+            </dl>
+            <ul class="tags"><li>Raspberry Pi</li><li>Linux</li><li>Networking</li></ul>
+            <div class="links">
+              <a href="https://ahmedsobhy28.github.io/BugsBunnys/" target="_blank" rel="noopener">Project page &#8599;</a>
+              <a href="https://github.com/AhmedSobhy28/BugsBunnys" target="_blank" rel="noopener">Code &#8599;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project-card reveal" data-tilt data-extra id="project-roadmap" data-category="study">
+          <a class="shot" href="https://cybersec-roadmap-kappa.vercel.app/" target="_blank" rel="noopener" aria-label="Open the Cyber Security Roadmap live demo">
+            <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span class="shot-url">cybersec-roadmap-kappa.vercel.app</span></span>
+            <span class="shot-screen"><img src="thumbs/roadmap.svg" alt="Screenshot of the Cyber Security Roadmap site" width="800" height="450" loading="lazy" decoding="async"></span>
+            <span class="shot-label">Live demo &#8599;</span>
+          </a>
+          <div class="card-body">
+            <div class="project-meta">
+              <span class="kicker">Security &middot; Learning</span>
+              <span class="badge">Live</span>
+            </div>
+            <h3>Cyber Security Roadmap</h3>
+            <dl class="details">
+              <dt>What it does</dt>
+              <dd>Static learning roadmap from zero knowledge to a first security role: a 30-week, 7-phase timeline in a terminal-style design with search and a progress bar.</dd>
+              <dt>Status</dt>
+              <dd>Live.</dd>
+            </dl>
+            <ul class="tags"><li>InfoSec</li><li>Roadmap</li><li>UI/UX</li></ul>
+            <div class="links">
+              <a href="https://cybersec-roadmap-kappa.vercel.app/" target="_blank" rel="noopener">Live demo &#8599;</a>
+              <a href="https://github.com/AhmedSobhy28/cybersec-roadmap" target="_blank" rel="noopener">Code &#8599;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project-card reveal" data-tilt data-extra id="project-weather" data-category="frontend">
+          <a class="shot" href="https://ahmedsobhy28.github.io/weather-app/" target="_blank" rel="noopener" aria-label="Open the Weather App live demo">
+            <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span class="shot-url">ahmedsobhy28.github.io/weather-app</span></span>
+            <span class="shot-screen"><img src="thumbs/weather.svg" alt="Screenshot of the weather station app" width="800" height="450" loading="lazy" decoding="async"></span>
+            <span class="shot-label">Live demo &#8599;</span>
+          </a>
+          <div class="card-body">
+            <div class="project-meta">
+              <span class="kicker">Utility &middot; REST API</span>
+              <span class="badge">Live</span>
+            </div>
+            <h3>Weather App</h3>
+            <dl class="details">
+              <dt>What it does</dt>
+              <dd>Weather app on live data from a public weather API: current conditions, a 24-hour chart, an hour-by-hour forecast, a 7-day outlook, recent places, C/F units, a "my location" button and an animated sky that follows the weather and the time of day. Data comes from Open-Meteo.</dd>
+              <dt>Status</dt>
+              <dd>Live. Weather data comes from a free public API, so it is only as accurate as that source.</dd>
+            </dl>
+            <ul class="tags"><li>REST API</li><li>Async</li><li>JS</li></ul>
+            <div class="links">
+              <a href="https://ahmedsobhy28.github.io/weather-app/" target="_blank" rel="noopener">Live demo &#8599;</a>
+              <a href="https://github.com/AhmedSobhy28/weather-app" target="_blank" rel="noopener">Code &#8599;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project-card reveal" data-tilt data-extra id="project-asma" data-category="frontend">
           <a class="shot" href="https://ahmedsobhy28.github.io/Asma-Allah-Husna-Interactive/" target="_blank" rel="noopener" aria-label="Open the Asma Allah Al-Husna live demo">
-            <img src="thumbs/asma.svg" alt="Screenshot of the Asma Allah Al-Husna app" width="800" height="450" loading="lazy" decoding="async">
+            <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span class="shot-url">ahmedsobhy28.github.io/Asma-Allah-Husna-Interactive</span></span>
+            <span class="shot-screen"><img src="thumbs/asma.svg" alt="Screenshot of the Asma Allah Al-Husna app" width="800" height="450" loading="lazy" decoding="async"></span>
             <span class="shot-label">Live demo &#8599;</span>
           </a>
           <div class="card-body">
@@ -368,9 +414,15 @@
         </article>
       </div>
 
-      <h3 class="subheading reveal">In progress</h3>
+      <div class="projects-foot">
+        <p class="filter-status" id="filter-status" aria-live="polite">Showing 4 of 8 projects.</p>
+        <button class="view-all" id="view-all" type="button" aria-expanded="false" aria-controls="project-grid">View all 8 projects</button>
+      </div>
 
-      <div class="projects-grid">
+      <div class="in-progress-group" id="in-progress">
+        <h3 class="subheading reveal">In progress</h3>
+
+        <div class="projects-grid">
         <article class="card project-card reveal" data-tilt>
           <div class="card-body">
             <div class="project-meta">
@@ -397,7 +449,8 @@
               <a href="https://ahmedsobhy.vercel.app/backlog.html" target="_blank" rel="noopener">All builds and ideas &#8599;</a>
             </div>
           </div>
-        </article>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -443,6 +496,38 @@
         <li class="reveal"><span class="dot"></span><div><h3>Cisco NetAcad</h3><p>Cisco Networking Academy</p></div><em>In progress</em></li>
         <li class="reveal"><span class="dot"></span><div><h3>Linux Fundamentals</h3><p>Self-study</p></div><em>Ongoing</em></li>
       </ul>
+    </section>
+
+    <section class="section" id="faq">
+      <p class="eyebrow">Before you write</p>
+      <h2 class="section-title reveal">Questions I get asked.</h2>
+
+      <div class="faq reveal">
+        <details>
+          <summary>What are you studying right now?</summary>
+          <p>Information Technology at Borg El Arab Technological University, on the networking track: CCNA, Network+ and Linux fundamentals. The web work runs next to it, and I keep both going.</p>
+        </details>
+        <details>
+          <summary>Which projects can I try without signing up?</summary>
+          <p>All eight cards above open a live demo and the code behind it. The Network Design Generator and the Websites Security Checker run end to end with no account.</p>
+        </details>
+        <details>
+          <summary>How finished are they, really?</summary>
+          <p>The badge on each card is the real state. MediTrust is a working pilot with about five medicines and about five users. The Network Design Generator is live, but the .pkt file it exports is a template I have not opened in Packet Tracer yet. BugsBunny Hardware is at the design stage, Fresh Produce Delivery is paused, and the Smart Study Planner is at 65% and I use it myself.</p>
+        </details>
+        <details>
+          <summary>What are your certifications?</summary>
+          <p>McKinsey Forward is completed. CCNA, CompTIA Network+, CISSP and Cisco NetAcad are in progress. The InfoSec4TC Cybersecurity Specialist program is listed as a program, and Linux fundamentals is self-study I keep going. I would rather show a course as in progress than dress it up.</p>
+        </details>
+        <details>
+          <summary>Where is your CV?</summary>
+          <p>The Download CV buttons open the PDF: one column, standard headings, no tables, so screening software reads it. Ask me on email or WhatsApp and I will send it straight back.</p>
+        </details>
+        <details>
+          <summary>How do I reach you?</summary>
+          <p>Email me at <a href="mailto:ah.sobhy07@gmail.com">ah.sobhy07@gmail.com</a> or message <a href="https://wa.me/201099886353" target="_blank" rel="noopener">+20 109 988 6353</a> on WhatsApp. I answer in Arabic or English.</p>
+        </details>
+      </div>
     </section>
 
     <section class="section contact" id="contact">
