@@ -226,6 +226,138 @@
     });
   }
 
+  // Project cards: four show at first, the chips filter by what each project
+  // actually is, and "View all" opens the rest. With scripting off every card
+  // stays on the page and the controls stay hidden.
+  function setupProjectFilter() {
+    var grid = document.getElementById('project-grid');
+    var chips = document.querySelectorAll('[data-filter]');
+    if (!grid || !chips.length) return;
+
+    var cards = Array.prototype.slice.call(grid.querySelectorAll('[data-category]'));
+    var status = document.getElementById('filter-status');
+    var viewAll = document.getElementById('view-all');
+    var inProgress = document.getElementById('in-progress');
+    var defaultCount = 4;
+    var active = 'all';
+    var expanded = false;
+
+    function pressOnly(chosen) {
+      chips.forEach(function (chip) {
+        chip.setAttribute('aria-pressed', String(chip === chosen));
+      });
+    }
+
+    function apply() {
+      var shown = 0;
+
+      cards.forEach(function (card, index) {
+        var matches = active === 'all' || card.dataset.category === active;
+        var beyondDefault = active === 'all' && !expanded && index >= defaultCount;
+        var hidden = !matches || beyondDefault;
+        card.classList.toggle('is-hidden', hidden);
+        if (!hidden) shown++;
+      });
+
+      grid.classList.toggle('show-all', expanded);
+      grid.classList.toggle('filtered', active !== 'all');
+
+      if (inProgress) inProgress.hidden = active !== 'all';
+
+      if (viewAll) {
+        viewAll.hidden = active !== 'all';
+        viewAll.setAttribute('aria-expanded', String(expanded));
+        viewAll.textContent = expanded
+          ? 'Show fewer projects'
+          : 'View all ' + cards.length + ' projects';
+      }
+
+      if (status) {
+        status.textContent = 'Showing ' + shown + ' of ' + cards.length + ' projects.';
+      }
+    }
+
+    chips.forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        active = chip.dataset.filter;
+        expanded = false;
+        pressOnly(chip);
+        apply();
+      });
+    });
+
+    if (viewAll) {
+      viewAll.addEventListener('click', function () {
+        expanded = !expanded;
+        apply();
+      });
+    }
+
+    // The "hired for" cards link to a project by anchor, and that project may
+    // be one of the hidden ones, so open the full list before the jump.
+    document.querySelectorAll('a[href^="#project-"]').forEach(function (link) {
+      link.addEventListener('click', function () {
+        var target = document.querySelector(link.getAttribute('href'));
+        if (!target || !target.classList.contains('is-hidden')) return;
+        active = 'all';
+        expanded = true;
+        chips.forEach(function (chip) {
+          chip.setAttribute('aria-pressed', String(chip.dataset.filter === 'all'));
+        });
+        apply();
+      });
+    });
+
+    apply();
+  }
+
+  // Marks the nav item of the section being read. The numbers in the nav are
+  // the same 01-05 the section eyebrows use.
+  function setupNavState() {
+    var nav = document.getElementById('menu');
+    if (!nav) return;
+
+    var items = Array.prototype.slice
+      .call(nav.querySelectorAll('a[href^="#"]'))
+      .map(function (link) {
+        return { link: link, section: document.getElementById(link.getAttribute('href').slice(1)) };
+      })
+      .filter(function (item) { return item.section; });
+
+    if (!items.length) return;
+
+    var scheduled = false;
+
+    function update() {
+      scheduled = false;
+      var line = window.innerHeight * 0.35;
+      var current = null;
+
+      items.forEach(function (item) {
+        if (item.section.getBoundingClientRect().top <= line) current = item.section;
+      });
+
+      items.forEach(function (item) {
+        var on = item.section === current;
+        item.link.classList.toggle('is-active', on);
+        if (on) {
+          item.link.setAttribute('aria-current', 'true');
+        } else {
+          item.link.removeAttribute('aria-current');
+        }
+      });
+    }
+
+    window.addEventListener('scroll', function () {
+      if (scheduled) return;
+      scheduled = true;
+      requestAnimationFrame(update);
+    }, { passive: true });
+
+    window.addEventListener('resize', update);
+    update();
+  }
+
   // The intro panel is decoration, so it never waits on the network. It lifts
   // as soon as the page is ready, and after 1.2s at the latest.
   function hideIntro() {
@@ -251,6 +383,8 @@
   countUp();
   trackScroll();
   setupMenu();
+  setupNavState();
+  setupProjectFilter();
   setupPointerEffects();
   hideIntro();
 })();

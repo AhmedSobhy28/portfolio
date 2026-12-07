@@ -1226,3 +1226,405 @@ button:focus-visible {
     animation: none;
   }
 }
+
+/* ---------------------------------------------------------------
+   Hire strip, project filters, browser frames, FAQ, numbered nav.
+   --------------------------------------------------------------- */
+
+/* Numbered nav items with an active state for the section in view */
+.nav-links a {
+  position: relative;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 7px;
+  padding: 4px 0;
+}
+
+.nav-links a.is-active {
+  color: var(--accent);
+}
+
+.nav-num {
+  font: 400 11px var(--mono);
+  letter-spacing: 0.06em;
+  color: rgba(161, 161, 170, 0.65);
+  transition: color 0.2s;
+}
+
+.nav-links a:hover .nav-num,
+.nav-links a.is-active .nav-num {
+  color: var(--accent);
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: -3px;
+  left: 0;
+  height: 1px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s;
+}
+
+.nav-links a.is-active::after {
+  transform: none;
+}
+
+.button.accent {
+  border: 0;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 700;
+}
+
+.button.accent:hover {
+  border: 0;
+  box-shadow: 0 8px 28px rgba(34, 211, 238, 0.35);
+}
+
+/* "What I can be hired for", right under the hero */
+.hire {
+  padding: 72px var(--gutter) 0;
+}
+
+.hire-inner {
+  max-width: var(--page-width);
+  margin: 0 auto;
+}
+
+.hire-title {
+  margin-bottom: 28px;
+  font-size: clamp(26px, 3.6vw, 42px);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+.hire-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.hire-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-small);
+  background: linear-gradient(180deg, var(--surface-raised), var(--surface));
+  transition: border-color 0.25s, transform 0.25s, box-shadow 0.25s;
+}
+
+.hire-card:hover {
+  border-color: rgba(34, 211, 238, 0.45);
+  transform: translateY(-3px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+}
+
+.hire-card h3 {
+  font-size: 17px;
+  letter-spacing: -0.01em;
+}
+
+.hire-card p {
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--muted);
+  text-wrap: pretty;
+}
+
+.hire-link {
+  margin-top: auto;
+  padding-top: 4px;
+  font: 400 12px var(--mono);
+  color: var(--accent);
+}
+
+.hire-link:hover {
+  text-decoration: underline;
+}
+
+/* Project filters: four cards until the reader asks for more */
+.project-filter {
+  display: none;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 26px;
+}
+
+.filter-chip {
+  padding: 9px 16px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--muted);
+  font: 500 13px 'Space Grotesk', sans-serif;
+  cursor: pointer;
+  transition: color 0.2s, border-color 0.2s, background 0.2s;
+}
+
+.filter-chip:hover {
+  border-color: rgba(34, 211, 238, 0.45);
+  color: var(--text);
+}
+
+.filter-chip[aria-pressed='true'] {
+  border-color: var(--accent);
+  background: rgba(34, 211, 238, 0.12);
+  color: var(--accent);
+}
+
+.projects-foot {
+  display: none;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.filter-status {
+  font: 400 12px var(--mono);
+  color: var(--muted);
+}
+
+.view-all {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 20px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  font: 500 14px 'Space Grotesk', sans-serif;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.view-all:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.view-all::after {
+  content: '\2193';
+  font: 400 14px var(--mono);
+  transition: transform 0.25s;
+}
+
+.view-all[aria-expanded='true']::after {
+  transform: rotate(180deg);
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.project-card {
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.28);
+  scroll-margin-top: calc(var(--nav-height) + 24px);
+}
+
+@media (scripting: enabled) {
+  .project-filter,
+  .projects-foot {
+    display: flex;
+  }
+
+  .project-card[data-extra] {
+    display: none;
+  }
+
+  .projects-grid.show-all .project-card[data-extra],
+  .projects-grid.filtered .project-card[data-extra] {
+    display: flex;
+  }
+}
+
+.project-card.is-hidden {
+  display: none !important;
+}
+
+/* One browser window per screenshot, so the eight cards read as one set */
+.shot {
+  aspect-ratio: auto;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-raised);
+}
+
+.shot-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 14px;
+  border-bottom: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.shot-bar i {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.shot-url {
+  min-width: 0;
+  margin-left: 8px;
+  padding: 3px 10px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.4);
+  font: 400 11px var(--mono);
+  color: var(--muted);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.shot-screen {
+  display: block;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #000;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.05);
+}
+
+.shot-screen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+/* Questions before you write */
+.faq {
+  display: grid;
+  gap: 10px;
+  max-width: 920px;
+}
+
+.faq details {
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-small);
+  background: var(--surface);
+  transition: border-color 0.2s;
+}
+
+.faq details[open] {
+  border-color: rgba(34, 211, 238, 0.4);
+}
+
+.faq summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 18px 22px;
+  font-size: 17px;
+  font-weight: 500;
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq summary::after {
+  content: '+';
+  flex: none;
+  font: 400 20px var(--mono);
+  color: var(--accent);
+}
+
+.faq details[open] summary::after {
+  content: '\2212';
+}
+
+.faq p {
+  max-width: 66ch;
+  padding: 0 22px 20px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--muted);
+  text-wrap: pretty;
+}
+
+.faq a {
+  color: var(--accent);
+}
+
+.faq a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 980px) {
+  .hire-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .hire {
+    padding-top: 56px;
+  }
+
+  .hire-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .nav-links a {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    padding: 14px 0;
+  }
+
+  .nav-links a::after {
+    display: none;
+  }
+
+  .nav-num {
+    font-size: 12px;
+  }
+
+  .projects-foot {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .filter-chip {
+    padding: 8px 14px;
+    font-size: 12px;
+  }
+
+  .faq summary {
+    padding: 16px 18px;
+    font-size: 16px;
+  }
+
+  .faq p {
+    padding: 0 18px 18px;
+  }
+}
+
+@media (scripting: none) {
+  .nav-links a {
+    padding: 0;
+  }
+
+  .nav-links a::after {
+    display: none;
+  }
+}
