@@ -4,7 +4,7 @@ Ahmed Sobhy's personal portfolio: one page, no framework, no build step, served
 by GitHub Pages. Eight project cards with live demos and source, plus a CV link
 and contact details.
 
-**Live:** https://ahmedsobhy28.github.io/portfolio-redesign/
+**Live:** https://ahmedsobhy28.github.io/portfolio/
 
 ![The portfolio home page](thumbs/og.jpg)
 
@@ -17,7 +17,7 @@ the code.
 
 The CV, the contact form and the backlog page are still served by my older site,
 ahmedsobhy.vercel.app, whose source is in
-[AhmedSobhy28/portfolio](https://github.com/AhmedSobhy28/portfolio).
+[AhmedSobhy28/portfolio-v1](https://github.com/AhmedSobhy28/portfolio-v1).
 
 ## Files
 
