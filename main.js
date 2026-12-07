@@ -126,13 +126,10 @@
       if (backToTop) {
         backToTop.classList.toggle('show', y > 700);
       }
-      if (whatsapp) {
-        // On phones the bubble only shows while reading the middle of the page,
-        // so it never covers the contact links or the footer.
-        var visible = touchLayout.matches
-          ? y > 300 && scrollable - y < 900
-          : y > 700;
-        whatsapp.classList.toggle('show', visible);
+      if (whatsapp && y > 80 && !whatsapp.classList.contains('show')) {
+        // The bubble stays off the first screen, then latches on once the page
+        // has been scrolled a little and stays for the rest of the visit.
+        whatsapp.classList.add('show');
       }
       if (nav) {
         nav.classList.toggle('hide', y > previousY && y > 300);
