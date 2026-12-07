@@ -1,8 +1,23 @@
-# Portfolio
+# Portfolio site
 
-My personal site: one page, no framework, no build step, served by GitHub Pages.
+Ahmed Sobhy's personal portfolio: one page, no framework, no build step, served
+by GitHub Pages. Eight project cards with live demos and source, plus a CV link
+and contact details.
 
 **Live:** https://ahmedsobhy28.github.io/portfolio-redesign/
+
+![The portfolio home page](thumbs/og.jpg)
+
+## What is on the page
+
+A hero, an about section, eight project cards, the stack I work in, credentials
+and contact. Each card carries a screenshot, a short description of what the
+project does and its current status, the stack, and links to the live demo and
+the code.
+
+The CV, the contact form and the backlog page are still served by my older site,
+ahmedsobhy.vercel.app, whose source is in
+[AhmedSobhy28/portfolio](https://github.com/AhmedSobhy28/portfolio).
 
 ## Files
 
@@ -12,7 +27,7 @@ My personal site: one page, no framework, no build step, served by GitHub Pages.
 | `style.css` | All styling, including the responsive rules and the reduced-motion overrides |
 | `main.js` | Page behaviour: headline animation, scroll reveals, stat counters, mobile menu, pointer effects |
 | `fonts/` | Space Grotesk and JetBrains Mono, latin subset, self-hosted |
-| `thumbs/` | Project screenshots and the portrait |
+| `thumbs/` | Project screenshots, the portrait and the social preview image |
 | `.github/workflows/security.yml` | Secret scan and SAST on every push and pull request |
 
 ## Running it locally
